@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/card";
 import { Badge } from "@/components/badge";
-import { homeServices, areas, metrics, clients } from "@/consts/baseConstants";
+import { homeServices, areas, metrics } from "@/consts/baseConstants";
 import { ArrowRight } from "lucide-react";
 import ClientsSlider from "@/components/ClientsSlider";
 

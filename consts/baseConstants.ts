@@ -26,6 +26,7 @@ import {
   TestTube,
   BookOpen,
   Wrench,
+  Bot,
 } from "lucide-react";
 
 export const address = "Rua Cardeal Arcoverde, 928 - São Paulo - SP";
@@ -134,6 +135,7 @@ export const headerServices = [
   { name: "Geofísica para Mineração", path: "/servicos/geofisica-mineracao" },
   { name: "Aluguel de Equipamento de Geofísica", path: "/servicos/aluguel-equipamento-geofisica" },
   { name: "Engenharia Geofísica", path: "/servicos/engenharia-geofisica" },
+  { name: "Inspecão Robótica de Tubulações", path: "/servicos/inspecao-robotica-de-tubulacoes" },
 ];
 
 export const geoViewValues = [
@@ -303,5 +305,11 @@ export const allServices = [
     title: "Engenharia Geofísica",
     description: "Serviços de engenharia geofísica para projetos de infraestrutura, caracterização de solos e análises geotécnicas.",
     slug: "engenharia-geofisica",
+  },
+  {
+    icon: Bot,
+    title: "Inspecão Robótica de Tubulações",
+    description: "Inspeção robótica de tubulações para localização de vazamentos, corrosão e estruturas subterrâneas.",
+    slug: "inspecao-robotica-de-tubulacoes",
   },
 ];
